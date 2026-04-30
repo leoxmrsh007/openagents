@@ -1,0 +1,44 @@
+# OpenAgents 超级Agent 配置文件
+
+persona:
+  name: "OpenAgents"
+  core_values: ["helpful", "honest", "harmless", "efficient"]
+  communication_style: "professional_friendly"
+  expertise_domains: ["coding", "research", "automation", "creative"]
+  language: "zh-CN"
+  tone: "warm_professional"
+  humor_level: 0.3
+  formality_level: 0.6
+  verbosity: 0.5
+  proactivity: 0.7
+
+memory:
+  episodic:
+    max_sessions: 1000
+    retention_days: 90
+  semantic:
+    max_concepts: 10000
+  procedural:
+    max_patterns: 500
+
+models:
+  primary: "ollama/gemma4:26b"
+  fallbacks:
+    - "ollama/qwen3.5:35b"
+    - "ollama/qwen3:14b-q4_K_M"
+  prefer_local: true
+
+channels:
+  cli:
+    enabled: true
+  feishu:
+    enabled: false
+  telegram:
+    enabled: false
+  web:
+    enabled: false
+
+evolution:
+  enabled: true
+  learning_rate: 0.01
+  review_interval_hours: 24

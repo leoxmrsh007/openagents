@@ -1,0 +1,116 @@
+Metadata-Version: 2.4
+Name: openagents
+Version: 0.1.0
+Summary: Super Agent Framework - Unified AI Agent System
+Author: OpenAgents Team
+License: MIT
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: requests>=2.31
+Requires-Dist: pyyaml>=6.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.21; extra == "dev"
+
+# OpenAgents - 超级Agent框架
+
+> 统一人格 · 长期记忆 · 自我进化 · 多Agent编排 · 全局Skills · 多渠道 · 本地云端融合
+
+## 架构概览
+
+OpenAgents 是一个统一的超级Agent框架，整合了 OpenClaw、claude-code-cn、OpenCode 的最佳特性：
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        OpenAgents 超级Agent                          │
+├─────────────────────────────────────────────────────────────────────┤
+│  ┌───────────┐ ┌──────────┐ ┌──────────┐ ┌──────────┐ ┌──────────┐ │
+│  │  Persona  │ │  Memory  │ │Evolution │ │Orchestr. │ │ Skills   │ │
+│  │  人格系统  │ │ 记忆系统  │ │ 进化系统  │ │ 编排引擎  │ │ 技能控制  │ │
+│  └───────────┘ └──────────┘ └──────────┘ └──────────┘ └──────────┘ │
+│  ┌───────────┐ ┌──────────┐ ┌──────────┐ ┌──────────┐ ┌──────────┐ │
+│  │ Channels  │ │  Model   │ │ Reasoning│ │  Engine  │ │  Hooks   │ │
+│  │ 多渠道管理 │ │ 模型路由  │ │ 推理引擎  │ │ LLM引擎  │ │ Hook机制  │ │
+│  └───────────┘ └──────────┘ └──────────┘ └──────────┘ └──────────┘ │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+## 核心特性
+
+### 1. 统一人格系统 (Persona Engine)
+- Big Five 人格特质模型
+- 自适应人格调整
+- 情境感知人格切换
+- 6种预置人格模板
+
+### 2. 长期复杂记忆 (Memory Core)
+- 情景记忆：事件/会话存储
+- 语义记忆：概念/知识图谱
+- 程序记忆：学习模式/技能
+- 记忆巩固机制
+
+### 3. 自我进化系统 (Self-Evolution)
+- 模式提取器
+- 技能自动生成
+- 反馈学习循环
+- 持续改进
+
+### 4. 多Agent编排 (Orchestrator)
+- 任务分解规划
+- 智能任务路由
+- 多Agent协调
+- 结果聚合
+
+### 5. 全局Skills控制
+- 统一技能注册表
+- 多源技能加载
+- 技能执行引擎
+
+### 6. 多渠道会话
+- CLI / 飞书 / Telegram / Web
+- 统一消息格式
+- 渠道管理器
+
+### 7. 本地云端融合
+- 本地优先策略
+- 自动降级
+- 成本优化
+
+### 8. 深度逻辑推理
+- 链式推理 (Chain-of-Thought)
+- 树状推理 (Tree-of-Thoughts)
+- 推理验证
+
+## 快速开始
+
+```bash
+# 安装依赖
+pip install -e .
+
+# 启动 CLI
+python -m openagents.main
+```
+
+## 项目结构
+
+```
+openagents/
+├── config/openagents.yaml    # 主配置文件
+├── openagents/
+│   ├── main.py               # 主入口
+│   ├── core/                 # 核心基础设施
+│   ├── persona/              # 人格系统
+│   ├── memory/               # 记忆系统
+│   ├── evolution/            # 自我进化
+│   ├── orchestrator/         # 多Agent编排
+│   ├── skills/               # 技能系统
+│   ├── channels/             # 渠道管理
+│   ├── model_router/         # 模型路由
+│   └── reasoning/            # 推理引擎
+├── data/                     # 数据目录
+└── tests/                    # 测试
+```
+
+## 许可证
+
+MIT License
